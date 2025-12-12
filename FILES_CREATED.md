@@ -90,7 +90,7 @@ routes/
 
 ### Router (public/index.php)
 ```php
-// Routes mapped:
+
 / → landing.blade.php
 /products → products.blade.php
 /about → about.blade.php

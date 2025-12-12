@@ -1,6 +1,4 @@
-/* ==========================================
-   GENERAL STYLES & RESET
-   ========================================== */
+
 
 * {
     margin: 0;
@@ -41,9 +39,7 @@ body {
     padding: 0 20px;
 }
 
-/* ==========================================
-   TYPOGRAPHY
-   ========================================== */
+
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
@@ -83,9 +79,7 @@ a:hover {
     color: var(--primary-dark);
 }
 
-/* ==========================================
-   BUTTONS
-   ========================================== */
+
 
 .btn {
     display: inline-block;
@@ -158,9 +152,7 @@ a:hover {
     font-size: 18px;
 }
 
-/* ==========================================
-   NAVIGATION BAR
-   ========================================== */
+
 
 .navbar {
     background-color: var(--white);
@@ -229,9 +221,7 @@ a:hover {
     transform-origin: left;
 }
 
-/* ==========================================
-   HERO SECTION
-   ========================================== */
+
 
 .hero {
     background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 50%, var(--secondary) 100%);
@@ -317,9 +307,7 @@ a:hover {
     }
 }
 
-/* ==========================================
-   PAGE HEADER
-   ========================================== */
+
 
 .page-header {
     background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
@@ -356,9 +344,7 @@ a:hover {
     z-index: 1;
 }
 
-/* ==========================================
-   FEATURES SECTION
-   ========================================== */
+
 
 .features {
     padding: 80px 20px;
@@ -421,9 +407,7 @@ a:hover {
     color: var(--gray-medium);
 }
 
-/* ==========================================
-   PRODUCTS SECTION
-   ========================================== */
+
 
 .products-section {
     padding: 80px 20px;
@@ -495,9 +479,7 @@ a:hover {
     line-height: 1.8;
 }
 
-/* ==========================================
-   PRICING SECTION
-   ========================================== */
+
 
 .pricing-section {
     padding: 80px 20px;
@@ -601,9 +583,7 @@ a:hover {
     border-bottom: none;
 }
 
-/* ==========================================
-   ABOUT SECTION
-   ========================================== */
+
 
 .about-section {
     padding: 80px 20px;
@@ -663,9 +643,7 @@ a:hover {
     color: var(--primary);
 }
 
-/* ==========================================
-   TEAM SECTION
-   ========================================== */
+
 
 .team-section {
     margin-top: 60px;
@@ -725,9 +703,7 @@ a:hover {
     font-size: 14px;
 }
 
-/* ==========================================
-   STATS SECTION
-   ========================================== */
+
 
 .stats-section {
     background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
@@ -778,9 +754,7 @@ a:hover {
     opacity: 0.9;
 }
 
-/* ==========================================
-   CONTACT SECTION
-   ========================================== */
+
 
 .contact-section {
     padding: 80px 20px;
@@ -866,9 +840,7 @@ a:hover {
     transform: translateY(-3px);
 }
 
-/* ==========================================
-   CONTACT FORM
-   ========================================== */
+
 
 .contact-form h2 {
     color: #0066cc;
@@ -925,9 +897,7 @@ a:hover {
     cursor: pointer;
 }
 
-/* ==========================================
-   MAP SECTION
-   ========================================== */
+
 
 .map-section {
     padding: 80px 20px;
@@ -948,9 +918,7 @@ a:hover {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-/* ==========================================
-   CTA SECTION
-   ========================================== */
+
 
 .cta {
     background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
@@ -989,9 +957,7 @@ a:hover {
     z-index: 2;
 }
 
-/* ==========================================
-   FOOTER
-   ========================================== */
+
 
 .footer {
     background: linear-gradient(135deg, var(--dark) 0%, #1a1a2e 100%);
@@ -1007,17 +973,13 @@ a:hover {
     opacity: 0.8;
 }
 
-/* ==========================================
-   MAIN CONTENT
-   ========================================== */
+
 
 .main-content {
     min-height: calc(100vh - 200px);
 }
 
-/* ==========================================
-   RESPONSIVE DESIGN
-   ========================================== */
+
 
 @media (max-width: 768px) {
     h1 {

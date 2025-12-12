@@ -9,7 +9,6 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="container">
             <div class="logo">
                 <h1><a href="/">Waine</a></h1>
             </div>
@@ -23,11 +22,9 @@
     </nav>
 
     <!-- Main Content -->
-    <main class="main-content">
         <?php echo isset($content) ? $content : ''; ?>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2025 Waine. All rights reserved.</p>
